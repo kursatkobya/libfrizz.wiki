@@ -84,6 +84,4 @@ Good commit messages are important because of two reasons:
    you submit a pull-request and they can not always infer the rationale from the changes themselves.
 
 Keeping in mind that the topic of what qualifies as a good commit message, is highly subjective, the
-authors of this document follow and highly recommend `GNOME's commit message guidelines`_.
-
-.. _`GNOME's commit message guidelines`: https://wiki.gnome.org/Git/CommitMessages/
+authors of this document follow and highly recommend https://wiki.gnome.org/Git/CommitMessages
