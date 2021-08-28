@@ -29,7 +29,7 @@ key not being set up. To fix this quickly
 Then add your new SSH key to the account on the git web frontend.
 A long guide (for GitHub) can be found here: https://help.github.com/articles/connecting-to-github-with-ssh/
 
-##For each set of changes
+## For each set of changes
 * Check out the main branch and make sure it is up to date.
 ```
    $ git checkout main
@@ -85,3 +85,16 @@ Good commit messages are important because of two reasons:
 
 Keeping in mind that the topic of what qualifies as a good commit message, is highly subjective, the
 authors of this document follow and highly recommend https://wiki.gnome.org/Git/CommitMessages
+
+## Please create pre-commit hook
+in .git/hooks folder, create file "pre-commit" and enter 
+```
+#!/bin/sh
+
+cargo --version
+cargo fmt -- --check
+cargo clippy -- -Dwarnings
+cargo test
+cargo run
+```
+this way we will not break our github actions.
