@@ -97,4 +97,4 @@ cargo clippy -- -Dwarnings
 cargo test
 cargo run
 ```
-this way we will not break our (github actions)[https://github.com/kursatkobya/libfrizz/actions].
+this way we will not break our [github actions](https://github.com/kursatkobya/libfrizz/actions).
