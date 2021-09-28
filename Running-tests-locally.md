@@ -1,0 +1,3 @@
+Caddy is used for local testing, Caddy is a http/s server written in golang. Easy to configure and run tests locally. Check https://caddyserver.com/docs/ for further.
+
+In test-suite folder there is run-tests.sh, which can run on linux or windows, in windows use gitbash or cygwin and it will install caddy and run written tests. Check https://github.com/kursatkobya/libfrizz/blob/main/test-suite/run-tests.sh
